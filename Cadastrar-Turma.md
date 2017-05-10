@@ -25,12 +25,13 @@
 3.
 
 ### Estrutura de Dados
-**Entidade 1**
-1.Nome
-2.Ano
-3.Sala
-4.Disciplina
-5.Curso
+**Turma**
+
+1. Nome
+2. Ano
+3. Sala
+4. Disciplina
+5. Curso
 
 ### Regras de negócio
 1.
