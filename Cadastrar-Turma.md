@@ -1,5 +1,38 @@
-Ano
-Nome
-Sala
-Disciplina
-Curso
+### Descrição
+
+### Atores
+1.
+2.
+
+### Pré-Condições
+1. Ter executado [Cadastrar Curso](Cadastrar-Curso)
+2. Ter executado [Cadastrar Disciplina](Cadastrar-Disciplina)
+
+### Fluxo Principal
+1.
+2.
+3.
+
+### Fluxos Alternativos
+**Alternativa ao passo 1.**
+1.
+2.
+3.
+
+**Alternativa ao passo 2.**
+1.
+2.
+3.
+
+### Estrutura de Dados
+**Entidade 1**
+1.Nome
+2.Ano
+3.Sala
+4.Disciplina
+5.Curso
+
+### Regras de negócio
+1.
+2.
+3.
