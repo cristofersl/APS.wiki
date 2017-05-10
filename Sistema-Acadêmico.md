@@ -4,6 +4,6 @@
 #Cadastros
 Cadastrar 
 
--[Cadastrar Turma] (cadastrar-turma)
+-[Cadastrar Turma](cadastrar-turma)
 
 ## Acadêmico
