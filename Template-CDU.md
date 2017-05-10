@@ -1,6 +1,3 @@
-### Nome
-{Nome do caso de uso} Meu caso de uso
-
 ### Descrição
 
 ### Atores
