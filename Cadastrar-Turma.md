@@ -11,7 +11,7 @@
 ### Fluxo Principal
 1. Acessar o link
 2. Sistema mostra consulta de turmas 
-3. +
+3. Adicionar turma
 4. Abre tela de cadastro conforme protótipo
 5. Preenche cadastro
 6. Clica no botão salvar
