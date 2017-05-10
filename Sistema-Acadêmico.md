@@ -7,12 +7,10 @@
 
 -[Cadastrar Turma](Cadastrar-Turma)
 
+-[Cadastrar Disciplina](Cadastrar-Disciplina)
 
+-[Cadastrar Professor](Cadastrar-Professor)
 
-
-## Acadêmico
-
-### Descrição
 
 ### Atores
 1.
