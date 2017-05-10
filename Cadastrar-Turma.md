@@ -1,7 +1,7 @@
 ### Descrição
 
 ### Atores
-1.
+1. Eu
 2.
 
 ### Pré-Condições
@@ -9,8 +9,8 @@
 2. Ter executado [Cadastrar Disciplina](Cadastrar-Disciplina)
 
 ### Fluxo Principal
-1.
-2.
+1. Acessar o link
+2. Sistema mostra consulta de turmas 
 3.
 
 ### Fluxos Alternativos
@@ -20,9 +20,9 @@
 3.
 
 **Alternativa ao passo 2.**
-1.
-2.
-3.
+1. 
+2. 
+3. 
 
 ### Estrutura de Dados
 **Turma**
@@ -34,6 +34,6 @@
 5. Curso
 
 ### Regras de negócio
-1.
-2.
-3.
+1. 
+2. 
+3. 
