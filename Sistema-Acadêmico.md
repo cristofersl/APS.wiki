@@ -11,6 +11,8 @@
 
 -[Cadastrar Professor](Cadastrar-Professor)
 
+-[Cadastrar Responsável](Cadastrar-Responsável)
+
 ## Acadêmico
 
 ## Financeiro
