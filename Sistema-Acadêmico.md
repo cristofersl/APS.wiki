@@ -14,6 +14,10 @@
 -[Cadastrar Responsável](Cadastrar-Responsável)
 
 ## Acadêmico
+-[Enturmar Aluno](Enturmar-Aluno)
+-[Enturmar ](Enturmar-)
+
+
 
 ## Financeiro
 
