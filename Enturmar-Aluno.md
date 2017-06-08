@@ -1,4 +1,5 @@
 ### Descrição
+Efetuar Enturmação de Alunos em Turmas Disponíveis
 
 ### Atores
 1. Secretaria/Atendente
