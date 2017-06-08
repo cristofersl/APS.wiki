@@ -22,6 +22,8 @@
 
 -[Notas das Avaliações](Notas-das-Avaliações)
 
+-[Notas dos Trabalhos](Notas-dos-Trabalhos)
+
 
 ## Financeiro
 
