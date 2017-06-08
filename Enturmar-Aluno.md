@@ -7,10 +7,12 @@
 ### Pré-Condições
 1. Ter executado [Cadastrar Aluno](Cadastrar-Aluno)
 2. Ter executado [Cadastrar Turma](Cadastrar-Turma)
+2. Ter Executado [Cadastrar Responsável](Cadastrar-Responsável)
 
 ### Fluxo Principal
-1.Usuário acessa a tela de enturmação
+1.Usuário acessa a tela de enturmação.
 2.Sistema exibe a listagem de turmas do ano letivo atual (consulta protótipo anexo 1)
+
 3.Usuário seleciona turma
 4.Sistema exibe alunos já enturmados na turma selecionada
 5.Usuário seleciona pesquisa de alunos
