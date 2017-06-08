@@ -57,7 +57,13 @@
 ### Estrutura de Dados
 **Enturmação**
 
-1. 
+1. Aluno.
+
+2. Turma.
+
+3. Data e hora.
+
+4. Usuário.
 
 ### Regras de negócio
-1. 
+1. RN1 - Validar número máximo de alunos por turma.
