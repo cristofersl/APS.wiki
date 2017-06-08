@@ -39,16 +39,23 @@
 14.Sistema atualiza listagem de turmas com contadores.
 
 ### Fluxos Alternativos
-**Alternativa ao passo 7.**
-1. 
+**Alternativa ao passo 9.**
+1. Usuário seleciona mais alunos do que permitido no cadastro da turma.
+2. Sistema exibe mensagem "Turma acima do limite".
+3. Sistema não efetua enturmação.
 
-**Alternativa ao passo 2.**
-1. 
-2. 
-3. 
+**Alternativa ao passo 10.**
+1. Usuário seleciona aluno com pendência financeira na biblioteca.
+2. Sistema exibe mensagem "Aluno esta em pendencia financeira".
+3. Sistema não efetua enturmação.
+
+**Alternativa ao passo 11.**
+1. Usuário seleciona aluno com pendência financeira na biblioteca.
+2. Sistema exibe mensagem "Aluno esta em pendencia financeira".
+3. Sistema não efetua enturmação.
 
 ### Estrutura de Dados
-**Enturmar**
+**Enturmação**
 
 1. 
 
