@@ -18,6 +18,8 @@
 
 -[Tranferir Aluno](Transferir-Aluno)
 
+-[Agendar Avaliações](Agendar-Avaliações)
+
 
 
 ## Financeiro
