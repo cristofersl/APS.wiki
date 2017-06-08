@@ -58,12 +58,11 @@
 **Enturmação**
 
 1. Aluno.
-
 2. Turma.
-
 3. Data e hora.
-
 4. Usuário.
 
 ### Regras de negócio
 1. RN1 - Validar número máximo de alunos por turma.
+2. RN2 - Não permitir enturmação de aluno com pendência na biblioteca.
+3. RN3 - Não permitir enturmação de aluno com pendência financeira.
