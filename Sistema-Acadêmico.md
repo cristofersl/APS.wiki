@@ -20,6 +20,7 @@
 
 -[Agendar Avaliações](Agendar-Avaliações)
 
+-[Notas das Avaliações](Notas-das-Avaliações)
 
 
 ## Financeiro
