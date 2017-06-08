@@ -12,7 +12,7 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis
 
 ### Fluxo Principal
 1. Usuário acessa a tela de enturmação.
-2. Sistema exibe a listagem de turmas do ano letivo atual (consulta protótipo anexo 1).
+2. Sistema exibe a listagem de turmas do ano letivo atual.
 3. Usuário seleciona turma.
 4. Sistema exibe alunos já enturmados na turma selecionada.
 5. Usuário seleciona pesquisa de alunos.
